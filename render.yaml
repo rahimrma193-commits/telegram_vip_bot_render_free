@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: telegram_vip_bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        value: "7597035485:AAEBiN4nYC63TasUCXKnEP3kAYarG3WSxi0"
+      - key: ADMIN_ID
+        value: "5130562279"
+      - key: VIP_INVITE_LINK
+        value: "https://t.me/+4ZDFweU1PatlMjk0"
